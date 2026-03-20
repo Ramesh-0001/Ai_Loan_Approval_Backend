@@ -1,0 +1,26 @@
+﻿============================================================
+TEST 1: Health Check
+============================================================
+Status Code: 200
+Response: {
+  "status": "healthy",
+  "timestamp": "2026-03-20T14:14:34.088140"
+}
+[OK] Health check PASSED
+
+============================================================
+TEST 2: Loan Prediction - SHOULD BE APPROVED
+============================================================
+Status Code: 500
+
+Decision: None
+Risk Score: None
+
+Reasoning:
+None
+
+[FAIL] Prediction test FAILED - Expected APPROVED, got None
+
+============================================================
+API VERIFICATION COMPLETE
+============================================================

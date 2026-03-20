@@ -1,0 +1,22 @@
+﻿============================================================
+TEST 1: Health Check
+============================================================
+Status Code: 404
+[FAIL] Health check FAILED: Expecting value: line 1 column 1 (char 0)
+
+============================================================
+TEST 2: Loan Prediction - SHOULD BE APPROVED
+============================================================
+Status Code: 500
+
+Decision: None
+Risk Score: None
+
+Reasoning:
+None
+
+[FAIL] Prediction test FAILED - Expected APPROVED, got None
+
+============================================================
+API VERIFICATION COMPLETE
+============================================================
